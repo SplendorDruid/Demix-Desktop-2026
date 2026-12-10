@@ -1,7 +1,7 @@
 # Demix
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Demix-Desktop-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Demix-Desktop-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Demix is a stem separation tool that splits any audio track into vocals, drums, bass, and other instruments.
